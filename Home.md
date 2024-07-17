@@ -3,7 +3,8 @@
 Create a new gleam project
 ```sh
 gleam new my_bot
-
+```
+```sh
 cd my_bot
 ```
 
