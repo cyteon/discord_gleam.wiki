@@ -1,0 +1,23 @@
+# Getting started
+
+Create a new gleam project
+```sh
+gleam new my_bot
+
+cd my_bot
+```
+
+Install discord_gleam
+```sh
+gleam add discord_gleam
+```
+
+Run a bot
+```gleam
+import discord_gleam
+import logging
+
+fn main() {
+  todo
+}
+```
