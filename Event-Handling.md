@@ -26,6 +26,7 @@ case packet {
 ```
 
 Your function should now look like this:
+```gleam
 fn event_handler(bot, packet: event_handler.Packet() {
   case packet {
     event_handler.ReadyPacket(ready) -> {
