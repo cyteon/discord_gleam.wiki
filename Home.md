@@ -18,6 +18,9 @@ import discord_gleam
 import logging
 
 fn main() {
-  todo
+  logging.configure()
+
+  let bot = discord_gleam.bot("YOUR TOKEN")
+  discord_gleam.run(bot, [])
 }
 ```
