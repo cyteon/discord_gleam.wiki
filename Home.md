@@ -22,7 +22,7 @@ import logging
 fn main() {
   logging.configure()
 
-  let bot = discord_gleam.bot("YOUR TOKEN", intents.Intents(message_content: True, guild_messages: True))
+  let bot = discord_gleam.bot("YOUR TOKEN", intents.default())
   discord_gleam.run(bot, [])
 }
 ```
